@@ -1,6 +1,8 @@
-# Electrostatic skeletons of convex polygons: uniqueness
+# Uniqueness and non-uniqueness of electrostatic skeletons: parallelograms, symmetry, and quadrilaterals
 
-Sukhraj Sachdeva, 2026-11-30. Zenodo: [10.5281/zenodo.24670755](https://doi.org/10.5281/zenodo.24670755) (reserved; live once published).
+Paper title: *Electrostatic skeletons of convex polygons: uniqueness*.
+
+Sukhraj Sachdeva, 2026-11-30. Zenodo: [10.5281/zenodo.24670755](https://doi.org/10.5281/zenodo.24670755).
 
 Eremenko's uniqueness conjecture states that every convex polygon has exactly one electrostatic skeleton. This paper proves that if the complement of S[w] is connected, then the Riesz measure of w is the only electrostatic skeleton. It verifies the condition for:
 - triangles;
